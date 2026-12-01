@@ -1,11 +1,11 @@
-﻿{
+{
   // GUI - Game Menu
   "OptionsTabTooltip": "UI Info Suite 2 选项",
   // some config options
   "Bool.ShowOptionsTabInMenu.DisplayedName": "在游戏菜单中显示选项",
   "Bool.ShowOptionsTabInMenu.Tooltip": "在游戏内菜单中启用额外的选项卡，您可以在其中配置此模组的每个选项。",
-  "Text.ApplyDefaultSettingsFromThisSave.DisplayedName": "应用此保存中的默认设置",
-  "Text.ApplyDefaultSettingsFromThisSave.Tooltip": "新角色将从这个保存的文件继承mod的设置。",
+  "Text.ApplyDefaultSettingsFromThisSave.DisplayedName": "应用此存档中的默认设置",
+  "Text.ApplyDefaultSettingsFromThisSave.Tooltip": "新角色将继承此存档中模组的设置。",
   "Keybinds.OpenCalendarKeybind.DisplayedName": "打开日历",
   "Keybinds.OpenCalendarKeybind.Tooltip": "通过热键打开日历。",
   "Keybinds.OpenQuestBoardKeybind.DisplayedName": "打开任务板",
@@ -90,10 +90,10 @@
   "ShowExperienceGain": "显示获得的经验值",
   "ShowLocationOfTownsPeople": "在地图上显示 NPC",
   "ShowAnimalsNeedPets": "显示动物需要关爱的图标",
-  "HideAnimalPetOnMaxFriendship": "在动物达到最大心情时隐藏",
+  "HideAnimalPetOnMaxFriendship": "动物好感度满时隐藏",
   "ShowCropAndBarrelTooltip": "显示作物与桶的剩余时间",
   "ShowItemEffectRanges": "显示稻草人与洒水器的范围",
-  "ButtonControlShow": "按下LeftCtrl显示当前，同时按下LeftAlt显示全部",
+  "ButtonControlShow": "按住左 Ctrl 显示当前范围，同时按住左 Alt 显示全部范围",
   "ShowBombRange": "显示炸弹摧毁范围",
   "ShowExtraItemInformation": "鼠标悬停时显示物品信息",
   "ShowHarvestPricesInShop": "在购买页面显示收获价格",
@@ -103,7 +103,7 @@
   "ShowTodaysGifts": "显示今天赠送的礼物",
   //Settings - Show icons
   "ShowBirthdayIcon": "显示生日图标",
-  "HideBirthdayIfFullFriendShip": "满好感度时隐藏生日图标",
+  "HideBirthdayIfFullFriendShip": "好感度满时隐藏生日图标",
   "ShowTravelingMerchant": "显示旅行商人",
   "HideMerchantWhenVisited": "在访问后隐藏",
   "ShowRainyDay": "显示雨天",
@@ -116,5 +116,5 @@
   "ShowSeasonalBerryHazelnut": "显示树上的榛子",
   //Others
   "LevelUp": "升级",
-  "TrackOnMap": "在地图追踪"
+  "TrackOnMap": "在地图上追踪"
 }
